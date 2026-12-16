@@ -1,0 +1,2 @@
+// Keep background tab work down when Nova is not visible.
+document.addEventListener("visibilitychange",()=>{document.documentElement.classList.toggle("nova-background",document.hidden)});
