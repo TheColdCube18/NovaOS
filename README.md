@@ -1,5 +1,7 @@
 # Nova OS
 
+![Nova OS Desktop](Screenshots/Desktop1.png)
+
 **Nova OS** is a customizable desktop environment that runs inside your web browser. It turns a browser tab into a familiar desktop-style workspace, with movable app windows, desktop tools, settings, and support for custom HTML apps.
 
 This repository contains **Nova OS Beta 0.1**, an early release intended for testing, feedback, and continued development.
