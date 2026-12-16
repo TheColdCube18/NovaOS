@@ -4,6 +4,14 @@
 
 This repository contains **Nova OS Beta 0.1**, an early release intended for testing, feedback, and continued development.
 
+## Development & Credits
+
+**Nova OS is a vibe-coded project.**
+
+AI tools were used extensively to help write, debug, optimize, and develop the code. The ideas, feature direction, design decisions, testing, and feedback come from the project creator.
+
+Please keep this in mind when reviewing the source code or contributing. Some parts may be AI-generated or AI-assisted.
+
 ## What Nova OS is
 
 Nova OS is not a separate operating system that replaces Windows, macOS, or Linux. It is a browser-based environment built with web technologies. You open it in a browser tab and interact with it through a desktop-style interface.
