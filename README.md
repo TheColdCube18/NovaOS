@@ -1,6 +1,7 @@
 # Nova OS
 
 ![Nova OS Desktop](Screenshots/Desktop1.png)
+![Nova OS Explorer](Screenshots/File-Explorer.png)
 
 **Nova OS** is a customizable desktop environment that runs inside your web browser. It turns a browser tab into a familiar desktop-style workspace, with movable app windows, desktop tools, settings, and support for custom HTML apps.
 
